@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riverside Bakery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a warm neighbourhood bakery's one-page site (sample project)
+   IDEA a bakery's paper bag and chalkboard menu
+   PICTURE a drawn loaf and croissant on a counter
+   COLOUR flour cream ground, crust brown ink, tomato-red accent, honey support
+   TYPE Fraunces for titles, Work Sans for text
+   LAYOUT laptop: title left, picture right, menu in two columns; phone: stacked */
+:root{color-scheme:light;--bg:#fff4e8;--ink:#3b2418;--crust:#5b3a29;--honey:#e8b27a;--red:#d9562f;--card:#ffffff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Work Sans',system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,16px)}
+header{background:var(--crust);color:#fff4e8}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
+header b{font:600 22px 'Fraunces',serif}
+header a{color:#fff4e8;text-decoration:none;margin-left:18px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:clamp(36px,6vw,80px)}
+h1{font:600 clamp(36px,5vw,56px)/1.05 'Fraunces',serif;margin:0 0 16px;text-wrap:balance}
+h2{font:600 clamp(28px,3.4vw,38px)/1.1 'Fraunces',serif;margin:0 0 20px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--red);color:#fff;font-weight:600;text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--crust);outline-offset:3px}
+section{padding-block:clamp(36px,5vw,64px)}
+.menu{background:var(--card);border-radius:20px;padding:clamp(20px,4vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 40px}
+.item{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed #e3cdb5}
+.item span:last-child{white-space:nowrap;font-weight:600}
+.info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.box{background:var(--card);border-radius:20px;padding:28px}
+.box p{margin:4px 0}
+form{display:grid;gap:12px}
+label{font-weight:600;font-size:15px}
+input,textarea{font:16px 'Work Sans',sans-serif;padding:12px;border:1px solid #d9bfa3;border-radius:10px;width:100%}
+button{min-height:48px;border:0;border-radius:999px;background:var(--red);color:#fff;font:600 16px 'Work Sans',sans-serif;cursor:pointer}
+#ok{color:#1f7a4d;font-weight:600;min-height:1.6em;margin:0}
+footer{background:var(--crust);color:#fff4e8;padding:24px 0;font-size:14px}
+@media(max-width:720px){.hero .wrap,.menu,.info{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><b>Riverside Bakery</b><nav><a href="#menu">Menu</a><a href="#visit">Visit</a></nav></div></header>
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Fresh bread, baked before sunrise.</h1>
+    <p>Sourdough, pastries and coffee made every morning in our small riverside kitchen.</p>
+    <a class="btn" href="#visit">Order ahead</a>
+  </div>
+  <svg viewBox="0 0 400 280" role="img" aria-label="A loaf of bread and a croissant on a counter">
+    <ellipse cx="200" cy="250" rx="190" ry="22" fill="#e3cdb5"/>
+    <ellipse cx="150" cy="175" rx="120" ry="70" fill="#c98a5b"/>
+    <ellipse cx="150" cy="160" rx="110" ry="55" fill="#e8b27a"/>
+    <path d="M70 150q30-28 60 0M120 140q30-28 60 0M170 150q30-28 60 0" fill="none" stroke="#fff4e8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M250 225q60-70 130 0q-20 22-65 22t-65-22z" fill="#d48a45"/>
+    <path d="M275 215q40-50 80 0M295 205q20-25 40 0" fill="none" stroke="#f3c98f" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+</div></div>
+
+<section id="menu"><div class="wrap">
+  <h2>Today's menu</h2>
+  <div class="menu">
+    <div class="item"><span>Country sourdough loaf</span><span>$8.00</span></div>
+    <div class="item"><span>Butter croissant</span><span>$3.75</span></div>
+    <div class="item"><span>Cinnamon roll</span><span>$4.25</span></div>
+    <div class="item"><span>Blueberry muffin</span><span>$3.50</span></div>
+    <div class="item"><span>Rosemary focaccia slice</span><span>$4.00</span></div>
+    <div class="item"><span>Drip coffee</span><span>$2.50</span></div>
+  </div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+  <h2>Visit or order ahead</h2>
+  <div class="info">
+    <div class="box">
+      <p><strong>Hours</strong></p>
+      <p>Tuesday to Friday, 7 AM to 3 PM</p>
+      <p>Saturday and Sunday, 8 AM to 2 PM</p>
+      <p>Closed Mondays</p>
+      <p style="margin-top:16px"><strong>Address</strong></p>
+      <p>12 River Street, Springfield</p>
+      <p>(555) 014-2280</p>
+    </div>
+    <div class="box">
+      <form id="f">
+        <label for="n">Your name</label><input id="n" required>
+        <label for="o">What would you like?</label><textarea id="o" rows="3" required></textarea>
+        <button type="submit">Send order</button>
+        <p id="ok" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Riverside Bakery is a made-up business. This is a sample website built by Xander.</div></footer>
+<script>
+{const f=document.getElementById('f');f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').textContent='Thanks! This is a sample page, so no order was sent.';f.reset();});}
+</script>
+</body>
+</html>
