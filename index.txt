@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xander Opoku Portfolio</title>
+<meta name="description" content="Xander builds websites, logos, scripts, Blender scripts, Discord bots and spreadsheet tools with AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a personal page that sells a young freelancer's work, confident and calm
+   IDEA a maker's desk at night: the things he builds lie open as glowing windows
+   PICTURE a cluster of six drawn windows: browser, logo, script, Blender cube, Discord chat, spreadsheet
+   COLOUR plum-black ground, white ink, rose accent, dusk support (fixed night palette)
+   TYPE Inter Tight 300 for titles, Inter for text
+   LAYOUT laptop: title and buttons left, picture right; phone: title, picture, buttons stacked */
+:root{color-scheme:dark;--bg:#1a0f1f;--panel:#24162b;--line:#3a2742;--ink:#ffffff;--soft:#d9cfe0;--rose:#ff8fa3;--dusk:#8f7aa8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:10px;font:600 18px/1 'Inter Tight',sans-serif;text-decoration:none}
+.mark b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--rose);color:var(--bg);font-weight:600}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;color:var(--soft)}
+nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
+.hero{padding:clamp(40px,7vw,96px) 0 clamp(32px,5vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+h1{font:300 clamp(36px,5.2vw,60px)/1.05 'Inter Tight',sans-serif;letter-spacing:-.02em;margin:0 0 20px;text-wrap:balance}
+h2{font:300 clamp(30px,3.6vw,44px)/1.1 'Inter Tight',sans-serif;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+h3{font:600 19px/1.3 'Inter Tight',sans-serif;margin:0 0 6px}
+.lead{font-size:18px;color:var(--soft);max-width:34em;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--line)}
+.btn.main{background:var(--rose);color:var(--bg);border-color:var(--rose)}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--dusk);outline-offset:3px}
+.pic{aspect-ratio:11/9;width:100%}
+.band{padding:clamp(40px,6vw,88px) 0;border-top:1px solid var(--line)}
+.sub{color:var(--soft);max-width:40em;margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card p{margin:0;color:var(--soft)}
+.ico{width:40px;height:40px;margin-bottom:14px}
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.work .card{display:flex;flex-direction:column;gap:12px}
+.thumb{border-radius:12px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:#2d1d36}
+.tag{font-size:13px;color:var(--dusk)}
+.card .btn{align-self:flex-start;margin-top:auto;min-height:44px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps .card h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;margin-right:10px;border-radius:50%;background:var(--dusk);color:var(--bg);font-size:15px}
+.hire{text-align:left;display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(24px,4vw,48px)}
+.hire p{margin:0;color:var(--soft)}
+footer{padding:28px 0 40px;color:var(--dusk);font-size:14px}
+.note{font-size:13px;color:var(--dusk);margin-top:14px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.pic{order:2}.hero .btns{order:3}.work,.steps,.hire{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}nav ul{gap:16px;font-size:15px}}
+@media(prefers-reduced-motion:no-preference){.blink{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="mark" href="#top"><b>X</b>Xander</a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#how">How I work</a></li><li><a href="#hire">Hire me</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>I build websites, logos, scripts and bots with AI.</h1>
+    <p class="lead">Hi, I'm Xander. I use Claude Code and other AI tools to make simple, working things for small businesses and creators, and I test every piece myself before you get it.</p>
+    <div class="btns"><a class="btn main" href="#hire">Hire me</a><a class="btn" href="#work">See my work</a></div>
+  </div>
+  <svg class="pic" viewBox="0 0 440 360" role="img" aria-label="Drawn windows showing a website, a logo, a script, a 3D cube, a chat bot and a spreadsheet">
+    <defs>
+      <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2742"/><stop offset="1" stop-color="#24162b"/></linearGradient>
+      <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff8fa3" stop-opacity=".35"/><stop offset="1" stop-color="#ff8fa3" stop-opacity="0"/></radialGradient>
+    </defs>
+    <circle cx="230" cy="180" r="190" fill="url(#glow)"/>
+    <!-- spreadsheet, back left -->
+    <g transform="translate(18 196) rotate(-6)">
+      <rect x="6" y="8" width="150" height="104" rx="12" fill="#000" opacity=".35"/>
+      <rect width="150" height="104" rx="12" fill="url(#gl)" stroke="#4a3454"/>
+      <g fill="none" stroke="#8f7aa8" stroke-width="1.5"><path d="M14 30h122M14 50h122M14 70h122M14 90h122M54 30v60M95 30v60"/></g>
+      <rect x="14" y="12" width="60" height="9" rx="4" fill="#8f7aa8"/>
+      <rect x="99" y="54" width="34" height="12" rx="3" fill="#ff8fa3"/>
+    </g>
+    <!-- blender cube, back right -->
+    <g transform="translate(296 18) rotate(7)">
+      <rect x="6" y="8" width="126" height="118" rx="12" fill="#000" opacity=".35"/>
+      <rect width="126" height="118" rx="12" fill="url(#gl)" stroke="#4a3454"/>
+      <g stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
+        <path d="M63 26 96 44v38L63 100 30 82V44z" fill="#8f7aa8"/>
+        <path d="M63 26 96 44 63 62 30 44z" fill="#d9cfe0"/>
+        <path d="M63 62v38L96 82V44z" fill="#5e4a72"/>
+      </g>
+      <g fill="#ff8fa3"><circle cx="63" cy="26" r="4"/><circle cx="96" cy="44" r="4"/><circle cx="30" cy="44" r="4"/><circle cx="63" cy="62" r="4"/></g>
+    </g>
+    <!-- browser, main -->
+    <g transform="translate(70 40)">
+      <rect x="8" y="12" width="250" height="180" rx="16" fill="#000" opacity=".4"/>
+      <rect width="250" height="180" rx="16" fill="#2d1d36" stroke="#5a4366"/>
+      <path d="M0 16a16 16 0 0 1 16-16h218a16 16 0 0 1 16 16v14H0z" fill="#3a2742"/>
+      <g fill="#8f7aa8"><circle cx="18" cy="15" r="4"/><circle cx="32" cy="15" r="4"/><circle cx="46" cy="15" r="4"/></g>
+      <rect x="66" y="9" width="160" height="12" rx="6" fill="#24162b"/>
+      <rect x="18" y="46" width="214" height="62" rx="10" fill="#ff8fa3"/>
+      <rect x="32" y="62" width="110" height="10" rx="5" fill="#1a0f1f"/>
+      <rect x="32" y="80" width="70" height="8" rx="4" fill="#1a0f1f" opacity=".6"/>
+      <rect x="166" y="72" width="52" height="22" rx="8" fill="#1a0f1f"/>
+      <g fill="#3a2742"><rect x="18" y="120" width="66" height="44" rx="8"/><rect x="92" y="120" width="66" height="44" rx="8"/><rect x="166" y="120" width="66" height="44" rx="8"/></g>
+    </g>
+    <!-- logo tile -->
+    <g transform="translate(10 52) rotate(-8)">
+      <rect x="5" y="7" width="86" height="86" rx="14" fill="#000" opacity=".4"/>
+      <rect width="86" height="86" rx="14" fill="#ffffff"/>
+      <path d="M22 64 43 22l21 42" fill="none" stroke="#1a0f1f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="43" cy="52" r="7" fill="#ff8fa3"/>
+    </g>
+    <!-- script terminal -->
+    <g transform="translate(196 196) rotate(4)">
+      <rect x="6" y="8" width="170" height="104" rx="12" fill="#000" opacity=".4"/>
+      <rect width="170" height="104" rx="12" fill="#120a16" stroke="#5a4366"/>
+      <g font-family="ui-monospace,Menlo,monospace" font-size="12">
+        <text x="14" y="28" fill="#8f7aa8">$ python sort_files.py</text>
+        <text x="14" y="50" fill="#d9cfe0">Sorted 248 files</text>
+        <text x="14" y="70" fill="#d9cfe0">into 6 folders</text>
+        <text x="14" y="90" fill="#ff8fa3">Done</text>
+      </g>
+      <rect class="blink" x="52" y="81" width="8" height="12" fill="#ff8fa3"/>
+    </g>
+    <!-- discord bubble -->
+    <g transform="translate(316 168)">
+      <rect x="5" y="7" width="112" height="70" rx="16" fill="#000" opacity=".4"/>
+      <path d="M16 0h80a16 16 0 0 1 16 16v32a16 16 0 0 1-16 16H40l-18 14v-14h-6A16 16 0 0 1 0 48V16A16 16 0 0 1 16 0z" fill="#8f7aa8"/>
+      <circle cx="22" cy="22" r="9" fill="#ffffff"/>
+      <rect x="38" y="15" width="56" height="8" rx="4" fill="#ffffff"/>
+      <rect x="38" y="30" width="40" height="7" rx="3.5" fill="#1a0f1f" opacity=".5"/>
+      <rect x="16" y="42" width="78" height="9" rx="4.5" fill="#ff8fa3"/>
+    </g>
+  </svg>
+</div></header>
+
+<section class="band" id="services"><div class="wrap">
+  <h2>What I can build for you</h2>
+  <p class="sub">Small, useful things done properly. Tell me what you need and I'll tell you honestly if I'm the right fit.</p>
+  <div class="grid">
+    <div class="card"><svg class="ico" viewBox="0 0 40 40"><rect x="3" y="6" width="34" height="28" rx="5" fill="none" stroke="#ff8fa3" stroke-width="2.5"/><path d="M3 14h34" stroke="#ff8fa3" stroke-width="2.5"/></svg><h3>Websites and landing pages</h3><p>Clean, mobile-friendly pages for a business, product, event or portfolio.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 40 40"><path d="M10 31 20 9l10 22" fill="none" stroke="#ff8fa3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="25" r="3.5" fill="#8f7aa8"/></svg><h3>Logos</h3><p>Simple, modern logos with the files you need for web and social media.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 40 40"><path d="M8 13l7 7-7 7M19 28h13" fill="none" stroke="#ff8fa3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Scripts and automations</h3><p>Python and JavaScript scripts that sort files, clean data or handle repeat tasks.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 40 40"><path d="M20 5 33 12v16l-13 7-13-7V12z" fill="none" stroke="#ff8fa3" stroke-width="2.5" stroke-linejoin="round"/><path d="M7 12l13 7 13-7M20 19v16" fill="none" stroke="#8f7aa8" stroke-width="2"/></svg><h3>Blender scripts</h3><p>Python scripts for Blender that automate modeling, scene setup or renders.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 40 40"><path d="M9 7h22a5 5 0 0 1 5 5v12a5 5 0 0 1-5 5H17l-7 6v-6H9a5 5 0 0 1-5-5V12a5 5 0 0 1 5-5z" fill="none" stroke="#ff8fa3" stroke-width="2.5" stroke-linejoin="round"/><circle cx="15" cy="18" r="2" fill="#8f7aa8"/><circle cx="25" cy="18" r="2" fill="#8f7aa8"/></svg><h3>Discord bots</h3><p>Custom bots for your server: commands, welcome messages, roles and more.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 40 40"><rect x="5" y="6" width="30" height="28" rx="4" fill="none" stroke="#ff8fa3" stroke-width="2.5"/><path d="M5 15h30M5 24h30M16 6v28" stroke="#8f7aa8" stroke-width="2"/></svg><h3>Spreadsheet trackers</h3><p>Google Sheets and Excel trackers that do the math for you.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+  <h2>Recent work</h2>
+  <p class="sub">A few things I've built. More samples are on the way.</p>
+  <div class="work">
+    <div class="card">
+      <div class="thumb"><svg viewBox="0 0 320 180" width="100%" height="100%" preserveAspectRatio="xMidYMid slice"><rect width="320" height="180" fill="#fff4e8"/><rect width="320" height="22" fill="#5b3a29"/><rect x="18" y="44" width="150" height="16" rx="4" fill="#5b3a29"/><rect x="18" y="68" width="110" height="9" rx="4" fill="#c98a5b"/><rect x="18" y="92" width="70" height="22" rx="8" fill="#d9562f"/><circle cx="240" cy="96" r="54" fill="#e8b27a"/><ellipse cx="240" cy="92" rx="38" ry="22" fill="#c98a5b"/><path d="M212 90q28-18 56 0" stroke="#fff4e8" stroke-width="4" fill="none"/></svg></div>
+      <span class="tag">Website · sample project</span>
+      <h3>Riverside Bakery landing page</h3>
+      <p>A one-page site for a made-up bakery, with a menu, opening hours and a contact button. Works on phones and computers.</p>
+      <a class="btn" href="bakery/">View the page</a>
+    </div>
+    <div class="card">
+      <div class="thumb"><svg viewBox="0 0 320 180" width="100%" height="100%"><rect width="320" height="180" fill="#2d1d36"/><g font-family="Inter,sans-serif" font-size="13"><circle cx="34" cy="40" r="12" fill="#8f7aa8"/><text x="56" y="36" fill="#fff" font-weight="600">Velvet</text><text x="56" y="54" fill="#d9cfe0">Welcome to the server! Pick a role below.</text><rect x="56" y="70" width="64" height="26" rx="6" fill="#ff8fa3"/><text x="66" y="88" fill="#1a0f1f">Gamer</text><rect x="128" y="70" width="70" height="26" rx="6" fill="#8f7aa8"/><text x="138" y="88" fill="#1a0f1f">Builder</text><circle cx="34" cy="132" r="12" fill="#d9cfe0"/><text x="56" y="128" fill="#fff" font-weight="600">You</text><text x="56" y="146" fill="#d9cfe0">/help</text></g></svg></div>
+      <span class="tag">Discord bot</span>
+      <h3>Velvet, a custom Discord bot</h3>
+      <p>A bot I'm building and setting up for a Discord server.</p>
+    </div>
+    <div class="card">
+      <div class="thumb"><svg viewBox="0 0 320 180" width="100%" height="100%"><rect width="320" height="180" fill="#ffffff"/><rect width="320" height="26" fill="#1f7a4d"/><g stroke="#d6dde3"><path d="M0 52h320M0 78h320M0 104h320M0 130h320M0 156h320M80 26v154M160 26v154M240 26v154"/></g><rect x="244" y="82" width="70" height="18" rx="3" fill="#ff8fa3"/><rect x="8" y="34" width="60" height="10" rx="3" fill="#1f7a4d"/><rect x="88" y="34" width="50" height="10" rx="3" fill="#1f7a4d"/><rect x="168" y="34" width="50" height="10" rx="3" fill="#1f7a4d"/></svg></div>
+      <span class="tag">Spreadsheet templates</span>
+      <h3>Budget, habit and freelancer templates</h3>
+      <p>Ready-to-use trackers: a budget tracker, a habit planner and a freelancer kit.</p>
+    </div>
+    <div class="card">
+      <div class="thumb"><svg viewBox="0 0 320 180" width="100%" height="100%"><rect width="320" height="180" fill="#120a16"/><g font-family="ui-monospace,Menlo,monospace" font-size="13"><text x="16" y="34" fill="#8f7aa8">modinfo.json</text><text x="16" y="62" fill="#d9cfe0">{ "type": "MOD_INFO",</text><text x="30" y="88" fill="#ff8fa3">"category": "content",</text><text x="30" y="114" fill="#d9cfe0">"dependencies": [ "dda" ] }</text></g></svg></div>
+      <span class="tag">Game mods</span>
+      <h3>Cataclysm: Dark Days Ahead mods</h3>
+      <p>Custom mods for the open-source survival game Cataclysm: Dark Days Ahead.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="how"><div class="wrap">
+  <h2>How I work</h2>
+  <div class="steps">
+    <div class="card"><h3>You tell me the idea</h3><p>Send what you need, plus any examples you like.</p></div>
+    <div class="card"><h3>I build and test it</h3><p>I build with AI, then check and adjust every part myself.</p></div>
+    <div class="card"><h3>You review and get the files</h3><p>Ask for changes, then get finished files you fully own.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="hire"><div class="wrap">
+  <div class="hire">
+    <div><h2>Have something in mind?</h2><p>Message me on Fiverr with your idea, and I'll reply with what it would take.</p></div>
+    <!-- Replace https://www.fiverr.com/ below with your own Fiverr profile link once it's live -->
+    <a class="btn main" href="https://www.fiverr.com/">Hire me on Fiverr</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Xander Opoku. Built with Claude Code.</div></footer>
+</body>
+</html>
