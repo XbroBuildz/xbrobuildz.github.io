@@ -50,6 +50,7 @@ h3{font:600 19px/1.3 'Inter Tight',sans-serif;margin:0 0 6px}
 .work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .work .card{display:flex;flex-direction:column;gap:12px}
 .thumb{border-radius:12px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:#2d1d36}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover}
 .tag{font-size:13px;color:var(--dusk)}
 .card .btn{align-self:flex-start;margin-top:auto;min-height:44px}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
@@ -170,10 +171,17 @@ footer{padding:28px 0 40px;color:var(--dusk);font-size:14px}
       <a class="btn" href="bakery/">View the page</a>
     </div>
     <div class="card">
-      <div class="thumb"><svg viewBox="0 0 320 180" width="100%" height="100%"><rect width="320" height="180" fill="#2d1d36"/><g font-family="Inter,sans-serif" font-size="13"><circle cx="34" cy="40" r="12" fill="#8f7aa8"/><text x="56" y="36" fill="#fff" font-weight="600">Velvet</text><text x="56" y="54" fill="#d9cfe0">Welcome to the server! Pick a role below.</text><rect x="56" y="70" width="64" height="26" rx="6" fill="#ff8fa3"/><text x="66" y="88" fill="#1a0f1f">Gamer</text><rect x="128" y="70" width="70" height="26" rx="6" fill="#8f7aa8"/><text x="138" y="88" fill="#1a0f1f">Builder</text><circle cx="34" cy="132" r="12" fill="#d9cfe0"/><text x="56" y="128" fill="#fff" font-weight="600">You</text><text x="56" y="146" fill="#d9cfe0">/help</text></g></svg></div>
-      <span class="tag">Discord bot</span>
-      <h3>Velvet, a custom Discord bot</h3>
-      <p>A bot I'm building and setting up for a Discord server.</p>
+      <div class="thumb"><img src="images/velvet-moods.jpg" width="1280" height="720" loading="lazy" alt="Velvet's animated avatar shown with nine different facial expressions, including calm, firm, proud, concerned and pout"></div>
+      <span class="tag">AI character · VTube Studio</span>
+      <h3>Velvet, my AI character</h3>
+      <p>An AI character I'm building that listens to my voice, talks back and changes mood as she speaks. Her animated avatar runs in VTube Studio and shows each mood on her face.</p>
+      <span class="tag">Avatar art: the Live2D model "Lilac Demoness", made by its original artist and used with their rig. The app, voice and moods are my own work.</span>
+    </div>
+    <div class="card">
+      <div class="thumb"><img src="images/roblox-blender-fight.jpg" width="1280" height="720" loading="lazy" alt="Two Roblox avatars squaring off in a boxing ring, rendered in Blender"></div>
+      <span class="tag">Blender tools</span>
+      <h3>Roblox to Blender avatar tools</h3>
+      <p>Python scripts that bring Roblox avatars into Blender, rig them and render them in scenes. I used them to animate and render a boxing fight between two avatars.</p>
     </div>
     <div class="card">
       <div class="thumb"><svg viewBox="0 0 320 180" width="100%" height="100%"><rect width="320" height="180" fill="#ffffff"/><rect width="320" height="26" fill="#1f7a4d"/><g stroke="#d6dde3"><path d="M0 52h320M0 78h320M0 104h320M0 130h320M0 156h320M80 26v154M160 26v154M240 26v154"/></g><rect x="244" y="82" width="70" height="18" rx="3" fill="#ff8fa3"/><rect x="8" y="34" width="60" height="10" rx="3" fill="#1f7a4d"/><rect x="88" y="34" width="50" height="10" rx="3" fill="#1f7a4d"/><rect x="168" y="34" width="50" height="10" rx="3" fill="#1f7a4d"/></svg></div>
